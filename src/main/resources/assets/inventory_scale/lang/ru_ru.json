@@ -1,0 +1,6 @@
+{
+  "screen.inventory_scale.title": "Масштаб инвентаря",
+  "screen.inventory_scale.value": "Масштаб: %s",
+  "screen.inventory_scale.reset": "Сброс",
+  "screen.inventory_scale.done": "Готово"
+}
