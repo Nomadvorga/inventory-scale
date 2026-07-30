@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "inventory_scale",
+  "version": "${version}",
+  "name": "Inventory Scale",
+  "description": "Scales the survival and creative inventory screens independently of the global GUI scale.",
+  "authors": ["codex"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.codex.inventoryscale.InventoryScaleClient"],
+    "modmenu": ["ru.codex.inventoryscale.ModMenuIntegration"]
+  },
+  "mixins": [
+    {
+      "config": "inventory-scale.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
