@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.codex.inventoryscale.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DuplicateRenderGuardMixin",
+    "MouseScaleMixin",
+    "ScreenScaleMixin",
+    "ScissorScaleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
