@@ -1,0 +1,6 @@
+{
+  "screen.inventory_scale.title": "Inventory Scale",
+  "screen.inventory_scale.value": "Scale: %s",
+  "screen.inventory_scale.reset": "Reset",
+  "screen.inventory_scale.done": "Done"
+}
